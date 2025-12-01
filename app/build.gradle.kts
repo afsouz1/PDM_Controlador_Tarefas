@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.pdm_biblioteca"
+    namespace = "com.example.pdm_controlador_tarefas"
     compileSdk = 36
 
     defaultConfig {

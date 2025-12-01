@@ -1,4 +1,4 @@
-package com.example.pdm_biblioteca
+package com.example.pdm_controlador_tarefas
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

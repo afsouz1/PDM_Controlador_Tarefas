@@ -4,35 +4,54 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:padding="24dp">
+
     <TextView
-        android:text="Título:"
+        android:text="Descrição:"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="8dp"/>
-    <EditText android:id="@+id/edtTitulo"
-        android:hint="Título"
+
+    <EditText
+        android:id="@+id/edtDescricao"
+        android:hint="Descrição da tarefa"
         android:inputType="textCapSentences"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"/>
+
     <TextView
-        android:text="Autor:"
+        android:text="Responsável:"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="8dp"/>
-    <EditText android:id="@+id/edtAutor"
-        android:hint="Autor"
+
+    <EditText
+        android:id="@+id/edtResponsavel"
+        android:hint="Nome do responsável"
         android:inputType="textCapSentences"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"/>
+
     <TextView
-        android:text="Ano:"
+        android:text="Porcentagem:"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="8dp"/>
-    <EditText android:id="@+id/edtAno"
-        android:hint="Ano"
-        android:inputType="number"
+
+    <SeekBar
+        android:id="@+id/seekBarPorcentagem"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="0"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/txtPorcentagem"
+        android:text="0%"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"/>
 
 </LinearLayout>

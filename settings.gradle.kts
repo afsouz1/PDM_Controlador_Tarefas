@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PDM_Biblioteca"
+rootProject.name = "PDM_ControladorTarefas"
 include(":app")
